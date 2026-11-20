@@ -1,12 +1,19 @@
 ---
 layout: default
 title: 乃木フェス / ボーダー 一覧表
-last_modified_at: 2026-10-28T19:04:30+09:00
+last_modified_at: 2026-11-20T16:25:21+09:00
 ---
 
 <time class="post-modified" datetime="{{ page.last_modified_at }}">
 Last modified at {{ page.last_modified_at }}
 </time>
+
+## BirYummy (ビリヤニ)
+
+<dl>
+  <dt>期間</dt><dd>2026/11/20 - 11/29</dd>
+  <dt>景品</dt><dd>宛名入りフォトスタンド、チェキ</dd>
+</dl>
 
 ## Beautiful World (世界はここにある)
 
