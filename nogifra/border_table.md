@@ -1,12 +1,25 @@
 ---
 layout: default
 title: 乃木フラ / ボーダー 一覧表
-last_modified_at: 2026-10-21T19:12:10+09:00
+last_modified_at: 2026-11-28T15:59:32+09:00
 ---
 
 <time class="post-modified" datetime="{{ page.last_modified_at }}">
 Last modified at {{ page.last_modified_at }}
 </time>
+
+## #33 さざ波は戻らない
+
+<dl>
+  <dt>期間</dt><dd>2026/12/03 - 12/13</dd>
+  <dt>景品</dt><dd>リアルイベント参加権</dd>
+</dl>
+
+### 予選
+
+<dl>
+  <dt>期間</dt><dd>2026/11/26 - 11/30</dd>
+</dl>
 
 ## #32 おひとりさま天国
 

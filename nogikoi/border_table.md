@@ -1,12 +1,38 @@
 ---
 layout: default
 title: 乃木恋 / ボーダー 一覧表
-last_modified_at: 2026-11-09T01:35:30+09:00
+last_modified_at: 2026-11-28T15:59:33+09:00
 ---
 
 <time class="post-modified" datetime="{{ page.last_modified_at }}">
 Last modified at {{ page.last_modified_at }}
 </time>
+
+## #54 彼氏EVENT Part2
+
+<dl>
+  <dt>期間</dt><dd>2026/12/22 - 12/28</dd>
+  <dt>景品</dt><dd>宛名入り直筆メッセージカード、うさぎサンタ彼女缶ケース</dd>
+</dl>
+
+### 運命の選択前
+
+<dl>
+  <dt>期間</dt><dd>2026/12/15 - 12/21</dd>
+</dl>
+
+## #54 彼氏EVENT Part1
+
+<dl>
+  <dt>期間</dt><dd>2026/12/07 - 12/13</dd>
+  <dt>景品</dt><dd>宛名入り直筆メッセージカード、うさぎサンタ彼女缶ケース</dd>
+</dl>
+
+### 運命の選択前
+
+<dl>
+  <dt>期間</dt><dd>2026/11/30 - 12/06</dd>
+</dl>
 
 ## 文化祭EVENT
 
@@ -285,7 +311,7 @@ Last modified at {{ page.last_modified_at }}
 | 長嶋     |   380m |   339m |   320m |   249m |   206m |   168m |   53m |
 | 森平     |   850m |   651m |   539m |   466m |   436m |   370m |   67m |
 
-## #51b 彼氏EVENT
+## #51 彼氏EVENT Part2
 
 <dl>
   <dt>期間</dt><dd>2026/05/25 - 06/07</dd>
@@ -312,7 +338,7 @@ Last modified at {{ page.last_modified_at }}
 | 長嶋     |  82,631m |  69,795m |  68,887m |  66,067m |  62,091m |  34,722m |  7,650m | 1,692m |   525m |
 | 矢田     | 282,451m | 210,453m | 182,192m | 168,280m | 164,023m | 113,138m |  9,735m | 1,182m |   399m |
 
-## #51a 彼氏EVENT
+## #51 彼氏EVENT Part1
 
 <dl>
   <dt>期間</dt><dd>2026/05/09 - 05/22</dd>
