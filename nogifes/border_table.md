@@ -1,12 +1,19 @@
 ---
 layout: default
 title: 乃木フェス / ボーダー 一覧表
-last_modified_at: 2026-11-30T16:52:17+09:00
+last_modified_at: 2026-12-03T15:23:00+09:00
 ---
 
 <time class="post-modified" datetime="{{ page.last_modified_at }}">
 Last modified at {{ page.last_modified_at }}
 </time>
+
+## 時の汀に君ばかり (君ばかり)
+
+<dl>
+  <dt>期間</dt><dd>2026/12/03 - 12/12</dd>
+  <dt>景品</dt><dd>宛名入りキャンバスアート、チェキ</dd>
+</dl>
 
 ## BirYummy (ビリヤニ)
 
