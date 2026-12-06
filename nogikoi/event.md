@@ -1,7 +1,7 @@
 ---
 layout: default
 title: 乃木恋 / 彼イベ走り方
-last_modified_at: 2026-09-30T19:14:39+09:00
+last_modified_at: 2026-12-06T14:30:17+09:00
 ---
 
 <time class="post-modified" datetime="{{ page.last_modified_at }}">
@@ -19,7 +19,7 @@ Last modified at {{ page.last_modified_at }}
 * 余裕があれば下記を購入。無くてもその分時間をかけられるのであれば不要。
     * イベントプレミアムセット (Vocal/Dance +50%, Pt +20%)
     * アプローチ応援セット (ドロップ +1)
-* ガチャはパネル天井を何度か引けるぐらいの余裕があれば。
+* ガチャは後半パネル天井を何度か引けるぐらいの余裕があれば。
   無課金であれば適宜その分ペンラ購入して叩く方が効率良い。
 
 ## 全体
@@ -32,28 +32,35 @@ Last modified at {{ page.last_modified_at }}
 
 * 神 Lv10 上限固定
 * 報酬で不足分の特攻 (最大 10 枚; Vocal/Dance 優先) を揃える。
-  以下、推しメン = <font color="red"><b>S</b></font>,
-  その他 = <font color="green"><b>A</b></font>/<font color="blue"><b>B</b></font>/...
-    1. <font color="red"><b>S</b></font> でアイテム獲得率アップ (x100) を拾い獲得率 x2 にする。
-    2. <font color="red"><b>S</b></font> で神 Lv10 ミニチェイン中に x40
+  以下、推しメン = <span style="color: red;"><b>S</b></span>,
+  その他 = <span style="color: green;"><b>A</b></span>/<span style="color: blue;"><b>B</b></span>/...
+    1. <span style="color: red;"><b>S</b></span> でアイテム獲得率アップ (x100) を拾い獲得率 x2 にする。
+    2. <span style="color: red;"><b>S</b></span> で神 Lv10 ミニチェイン中に x40
        → 計 50 回 = 報酬カード 1 枚確定
         * アピール開始戻る技が必須 (エフェクトスキップ)
-    3. <font color="red"><b>S</b></font> へアプローチして好感度 50 報酬でカード進化 (特攻 +20%)
+    3. <span style="color: red;"><b>S</b></span> へアプローチして好感度 50 報酬でカード進化 (特攻 +20%)
         * 前半はデートでのドロ率 x1.2, 好感度上昇 x2 の効果あり
-    4. 続けて <font color="red"><b>S</b></font> @ 獲得率 x2 でアイテム獲得率アップ (x100) を拾う。
-    5. 4 のアイテムを次の <font color="green"><b>A</b></font> に渡して x2 にする。
-    6. 続けて <font color="green"><b>A</b></font> @ 獲得率 x2 でアイテム獲得率アップ (x100) を拾う。
-    7. <font color="green"><b>A</b></font> で神 Lv10 ミニチェイン中に x40
+    4. 続けて <span style="color: red;"><b>S</b></span> @ 獲得率 x2 でアイテム獲得率アップ (x100) を拾う。
+    5. 4 のアイテムを次の <span style="color: green;"><b>A</b></span> に渡して x2 にする。
+    6. 続けて <span style="color: green;"><b>A</b></span> @ 獲得率 x2 でアイテム獲得率アップ (x100) を拾う。
+    7. <span style="color: green;"><b>A</b></span> で神 Lv10 ミニチェイン中に x40
        および好感度 50 報酬で特攻追加 (+20%)
-    8. 6 のアイテムを次の <font color="blue"><b>B</b></font> に渡して x2 にする。
+        * デイリー総合ランキング 1,500 位報酬用に日にちを分散させて取得するのが吉
+    8. 6 のアイテムを次の <span style="color: blue;"><b>B</b></span> に渡して x2 にする。
     9. 6~8 を特攻枠埋まるまでメンバー替えて繰り返す。
-* <font color="red"><b>S</b></font> の他のステージを回りアプローチ効果を全て最大にする。
+* <span style="color: red;"><b>S</b></span> の他のステージを回りアプローチ効果を全て最大にする。
 * その後ひたすらチャーマラと神 Lv10 叩き続けて飴確保 (好感度ランダム報酬)
+    * 目安は飴約 1,000 個。後々神 Lv20 ミニチェインから一気に Lv60 まで上げられるため。
+
+## 前半最終日ラスト (後半でガチャを引かない場合)
+
+* 神 Lv 上限最大にし、Lv10 → Lv20 ミニチェインから一気に Lv60 まで上げる。
+    * 前半のドロ率/好感度上昇効果を最大限受けるため。
 
 ## 後半 (運命の選択後)
 
 * 神 Lv 上限最大
-* ひたすらチャーマラ
+* ひたすらチャーマラ & 神 Lv60
 * 必要に応じてペンラ購入
 
 ## その他コメント
